@@ -124,6 +124,7 @@ Purpose
 prevents duplicate processing
 enables reruns via clearing Deck URL
 tracks report generation status
+
 Execution Flow
 1. Read sheet data
 2. Validate row eligibility
@@ -135,23 +136,23 @@ Execution Flow
 8. Insert chart images
 9. Save presentation
 10. Write back Deck URL + timestamp
+
 Design Characteristics
-Idempotent: avoids duplicate outputs via Deck URL
-Template-driven: all layout controlled in Slides
-Deterministic narrative: no external dependencies (no AI)
-Extensible image system: add new charts via imageMappings
-Formatting fidelity: uses getDisplayValues() for exact output
-Current Limitations
-Narrative is rule-based only (no AI)
-Insight, recommendation, and summary are not separated
-No campaign-type or client-category awareness
-No caching or status gating beyond Deck URL
-Result
+* Idempotent: avoids duplicate outputs via Deck URL
+* Template-driven: all layout controlled in Slides
+* Deterministic narrative: no external dependencies (no AI)
+* Extensible image system: add new charts via imageMappings
+* Formatting fidelity: uses getDisplayValues() for exact output
+* Current Limitations
+* Narrative is rule-based only (no AI)
+* Insight, recommendation, and summary are not separated
+* No campaign-type or client-category awareness
+* No caching or status gating beyond Deck URL
+* Result
 
 A deterministic, scalable reporting system that converts structured campaign data into fully formatted Google Slides decks with:
 
-dynamic content population
-embedded chart visuals
-standardized narrative output
+* dynamic content population
+* embedded chart visuals
+* standardized narrative output
 
-If you want, I can next give you a “delta doc” showing exactly what changes when you introduce AI (diff-style).
